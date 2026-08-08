@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+dataset/
+datasets/
+
+.vscode/
+
+.DS_Store
+Thumbs.db
